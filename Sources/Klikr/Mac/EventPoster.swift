@@ -21,8 +21,8 @@ final class EventPoster {
         guard !dryRun else { return }
         if useIOHID {
             let result = postIOHID(code, down: down, flags: flags, isRepeat: isRepeat)
-            PreLogin.log("iohid key \(code) down=\(down) result=\(result)")
-            return
+            PreLogin.log("iohid key \(code) down=\(down) flags=\(flags.rawValue) result=\(result)")
+            if result == KERN_SUCCESS { return }
         }
         PreLogin.log("cgevent key \(code) down=\(down)")
         guard let e = CGEvent(keyboardEventSource: source, virtualKey: code, keyDown: down) else { return }

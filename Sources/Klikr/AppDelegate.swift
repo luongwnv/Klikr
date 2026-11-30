@@ -83,7 +83,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         // At the login window there is no user session: no menu bar item, prompts or login items
         if PreLogin.isActiveMode {
             let canPost = CGPreflightPostEventAccess()
-            poster.useIOHID = !canPost
+            // CGEvents from this root agent do not reach the login window's password field
+            poster.useIOHID = true
+            engine.tapOnly = true
             PreLogin.log("start uid=\(getuid()) euid=\(geteuid()) canPost=\(canPost) canListen=\(CGPreflightListenEventAccess()) "
                          + "axTrusted=\(AXIsProcessTrusted()) secureInput=\(IsSecureEventInputEnabled()) layout=\(initial.id)")
             PreLogin.log("interceptor=\(interceptor.start()) monitor=\(settings.trackPhysical ? monitor.start() : false) "

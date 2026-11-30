@@ -31,9 +31,21 @@ enum PreLogin {
     }
     static var isInstalled: Bool { FileManager.default.fileExists(atPath: agentPath) }
 
-    /// Settings copied from the user at install time; the login window always shows the keyboard.
+    /// Home folder of the user who last logged in, read from loginwindow's own preferences.
+    static var lastUserHome: String? {
+        guard let name = NSDictionary(contentsOfFile: "/Library/Preferences/com.apple.loginwindow.plist")?["lastUserName"] as? String,
+              let pw = getpwnam(name), let dir = pw.pointee.pw_dir else { return nil }
+        return String(cString: dir)
+    }
+
+    /// The last user's current settings (this runs as root, so their preferences file is readable),
+    /// falling back to the copy made at install time. The login window always shows the keyboard.
     static func overrides() -> [String: Any] {
         var d = (NSDictionary(contentsOfFile: supportDir + "/settings.plist") as? [String: Any]) ?? [:]
+        if let home = lastUserHome,
+           let live = NSDictionary(contentsOfFile: home + "/Library/Preferences/dev.klikr.Klikr.plist") as? [String: Any] {
+            d.merge(live) { _, new in new }
+        }
         d["visible"] = true
         d["clickThrough"] = false
         return d

@@ -248,6 +248,9 @@ enum LayoutStore {
         dirs.append(URL(fileURLWithPath: PreLogin.supportDir).appendingPathComponent("layouts"))
         dirs.append(legacyUserDirectory)
         dirs.append(userDirectory)
+        if PreLogin.isActiveMode, let home = PreLogin.lastUserHome {
+            dirs.append(URL(fileURLWithPath: home + "/Library/Application Support/Klikr/layouts", isDirectory: true))
+        }
         return dirs
     }
 

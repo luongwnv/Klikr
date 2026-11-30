@@ -62,7 +62,8 @@ final class AppSettings: ObservableObject {
             "margin": 24.0, "scale": 1.0, "opacity": 0.96, "splitGap": 0.0,
             "visible": true, "clickThrough": false, "trackPhysical": true, "customX": 100.0, "renderStyle": RenderStyle.photo.rawValue, "language": Lang.vi.rawValue, "showLegends": true, "customY": 100.0,
         ])
-        if PreLogin.isActiveMode { d.register(defaults: PreLogin.overrides()) }
+        // The argument domain outranks anything saved under root's own preferences
+        if PreLogin.isActiveMode { d.setVolatileDomain(PreLogin.overrides(), forName: UserDefaults.argumentDomain) }
         layoutID = d.string(forKey: "layoutID") ?? "split40"
         anchor = Anchor(rawValue: d.string(forKey: "anchor") ?? "") ?? .bottom
         screenMode = ScreenMode(rawValue: d.string(forKey: "screenMode") ?? "") ?? .primary

@@ -316,7 +316,17 @@ final class KeyboardView: NSView {
     override func mouseDown(with event: NSEvent) {
         let p = convert(event.locationInWindow, from: nil)
         PreLogin.log("view mouseDown at \(p)")
-        if !pressTarget(at: p), let w = window {
+        let pressed = pressTarget(at: p)
+        if pressed, engine.tapOnly {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.06) { [weak self] in
+                MainActor.assumeIsolated {
+                    PreLogin.log("tap release")
+                    self?.engine.release()
+                }
+            }
+            return
+        }
+        if !pressed, let w = window {
             drag = (NSEvent.mouseLocation, w.frame.origin)
             dragMoved = false
         }
@@ -330,6 +340,7 @@ final class KeyboardView: NSView {
     }
 
     override func mouseUp(with event: NSEvent) {
+        PreLogin.log("view mouseUp")
         if drag != nil {
             if dragMoved, let w = window { onMoved?(w.frame.origin) }
             drag = nil

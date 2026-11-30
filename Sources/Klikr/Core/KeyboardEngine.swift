@@ -185,7 +185,11 @@ final class KeyboardEngine {
         }
     }
 
+    /// Clicks are single taps with no auto-repeat (the login window, where mouse-ups can go missing).
+    var tapOnly = false
+
     private func startRepeat(_ action: @escaping () -> Void) {
+        if tapOnly { return }
         let (initial, interval) = Self.repeatTiming()
         // A lost mouse-up must never leave a key auto-repeating
         let fire = { [weak self] in
