@@ -66,6 +66,9 @@ Bàn phím ảo cho macOS, trông y hệt bàn phím thật. Klikr hiển thị 
 | `23-iso75-red` | 75% ISO tiếng Đức, đỏ trắng, có núm xoay |
 | `24-hiragana` | 60% chữ hiragana đỏ |
 | `25-cherry60` | Cherry 60% HHKB màu xám |
+| `27-split65-blue` | 65% tách đôi, xám xanh, có núm xoay |
+| `28-split36` | Split 36 phím |
+| `29-split-frost` | Split vỏ nhựa trắng mờ, 2 núm xoay |
 
 ## Cài đặt
 

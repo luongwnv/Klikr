@@ -63,6 +63,9 @@ An on-screen keyboard for macOS that looks exactly like a real keyboard. Klikr s
 | `23-iso75-red` | 75% ISO German, red and white, with a knob |
 | `24-hiragana` | 60% with red hiragana legends |
 | `25-cherry60` | Cherry 60% HHKB, grey |
+| `27-split65-blue` | 65% split, grey and blue, with a knob |
+| `28-split36` | 36-key split |
+| `29-split-frost` | Split in a white frosted case, with two knobs |
 
 ## Settings
 

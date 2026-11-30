@@ -1117,7 +1117,7 @@ def make_skin(lid, spec, keys, ppu=120):
         warped = Image.fromarray(arr.astype('uint8'), 'RGBA')
     warped = dim_lights(warped, spec.get('dim', []), x0, y0, ppu)
     warped = clean_displays(lid, warped, H, x0, y0, ppu)
-    warped = clean_remapped(warped, [k for k in keys if k.get('remap') and k.get('group') == spec.get('group', k.get('group'))],
+    warped = clean_remapped(warped, [k for k in keys if k.get('remap') and not k.get('blank') and k.get('group') == spec.get('group', k.get('group'))],
                             x0, y0, ppu)
     key_caps = None
     if spec.get('fit_caps', True):
@@ -1494,6 +1494,8 @@ def main():
                 data['remapCleaned'] = True
             if lid in CAPS:
                 data['cap'] = {'inset': CAPS[lid][0], 'radius': CAPS[lid][1]}
+        for k in data['keys']:
+            k.pop('blank', None)
         dump(path, data)
         print(lid, len(data['keys']), 'keys')
 

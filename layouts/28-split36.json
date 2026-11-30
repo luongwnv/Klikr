@@ -1,0 +1,58 @@
+{
+  "name": "36-key Split",
+  "spacing": {"x": 19.05, "y": 19.05},
+  "layers": [
+    {"name": "Base", "short": "abc"},
+    {"name": "Number", "short": "123"},
+    {"name": "Nav", "short": "nav"}
+  ],
+  "groups": {
+    "left": {"key": "#d9dad8", "keyTop": "#e9eae8", "legend": "#2a2c30", "case": "#2a2a2c", "plate": "#7a1e22", "splitShift": 0},
+    "right": {"key": "#d9dad8", "keyTop": "#e9eae8", "legend": "#2a2c30", "case": "#2a2a2c", "plate": "#7a1e22", "splitShift": 1}
+  },
+  "keys": [
+    {"id": "L00", "group": "left", "x": 0.0, "y": 0, "actions": ["q", "1", "f1"], "cap": [0.023, 0.038, -0.023, -0.026]},
+    {"id": "L10", "group": "left", "x": 1.0, "y": 0, "actions": ["w", "2", "f2"], "cap": [0.023, 0.036, -0.013, -0.028]},
+    {"id": "L20", "group": "left", "x": 2.0, "y": 0, "actions": ["e", "3", "f3"], "cap": [0.023, 0.035, -0.003, -0.03]},
+    {"id": "L30", "group": "left", "x": 3.0, "y": 0, "actions": ["r", "4", "f4"], "cap": [0.023, 0.034, 0.006, -0.032]},
+    {"id": "L40", "group": "left", "x": 4.0, "y": 0, "actions": ["t", "5", "f5"], "cap": [0.023, 0.032, 0.016, -0.033]},
+    {"id": "L01", "group": "left", "x": 0.0, "y": 1, "actions": ["a", "shift+1", "lctrl"], "cap": [0.023, 0.034, -0.023, 0.032]},
+    {"id": "L11", "group": "left", "x": 1.0, "y": 1, "actions": ["s", "shift+2", "lopt"], "cap": [0.023, 0.033, -0.013, 0.031]},
+    {"id": "L21", "group": "left", "x": 2.0, "y": 1, "actions": ["d", "shift+3", "lcmd"], "cap": [0.023, 0.031, -0.004, 0.029]},
+    {"id": "L31", "group": "left", "x": 3.0, "y": 1, "actions": ["f", "shift+4", "lshift"], "homing": true, "cap": [0.023, 0.03, 0.006, 0.027]},
+    {"id": "L41", "group": "left", "x": 4.0, "y": 1, "actions": ["g", "shift+5", "capslock"], "cap": [0.023, 0.028, 0.015, 0.025]},
+    {"id": "L02", "group": "left", "x": 0.0, "y": 2, "actions": ["z", "esc", "lcmd+z"], "cap": [0.023, 0.03, -0.023, 0.091]},
+    {"id": "L12", "group": "left", "x": 1.0, "y": 2, "actions": ["x", "tab", "lcmd+x"], "cap": [0.023, 0.029, -0.014, 0.09]},
+    {"id": "L22", "group": "left", "x": 2.0, "y": 2, "actions": ["c", "`", "lcmd+c"], "cap": [0.022, 0.027, -0.004, 0.088]},
+    {"id": "L32", "group": "left", "x": 3.0, "y": 2, "actions": ["v", "'", "lcmd+v"], "cap": [0.022, 0.026, 0.006, 0.086]},
+    {"id": "L42", "group": "left", "x": 4.0, "y": 2, "actions": ["b", "shift+'", "lcmd+lshift+z"], "cap": [0.022, 0.025, 0.015, 0.084]},
+    {"id": "LT2", "group": "left", "x": 2.0, "y": 3, "actions": ["lshift", null, "f11"], "remap": true, "cap": [0.022, 0.024, -0.004, 0.147]},
+    {"id": "LT3", "group": "left", "x": 3.0, "y": 3, "actions": ["mo(1)", null, "f12"], "remap": true, "cap": [0.022, 0.022, 0.005, 0.145]},
+    {"id": "LT4", "group": "left", "x": 4.0, "y": 3, "actions": ["space"], "remap": true, "color": "#d7302c", "legend": "#ffffff", "labels": ["space"], "cap": [0.022, 0.021, 0.015, 0.143]},
+    {"id": "R00", "group": "right", "x": 5.8, "y": 0, "actions": ["y", "6", "f6"], "cap": [0.004, 0.044, 0.021, -0.029]},
+    {"id": "R10", "group": "right", "x": 6.8, "y": 0, "actions": ["u", "7", "f7"], "cap": [-0.007, 0.046, 0.026, -0.026]},
+    {"id": "R20", "group": "right", "x": 7.8, "y": 0, "actions": ["i", "8", "f8"], "cap": [-0.018, 0.049, 0.031, -0.023]},
+    {"id": "R30", "group": "right", "x": 8.8, "y": 0, "actions": ["o", "9", "f9"], "cap": [-0.029, 0.051, 0.036, -0.02]},
+    {"id": "R40", "group": "right", "x": 9.8, "y": 0, "actions": ["p", "0", "f10"], "cap": [-0.04, 0.054, 0.041, -0.017]},
+    {"id": "R01", "group": "right", "x": 5.8, "y": 1, "actions": ["h", "shift+6", "left"], "cap": [0.008, 0.027, 0.02, 0.026]},
+    {"id": "R11", "group": "right", "x": 6.8, "y": 1, "actions": ["j", "shift+7", "down"], "homing": true, "cap": [-0.003, 0.029, 0.026, 0.029]},
+    {"id": "R21", "group": "right", "x": 7.8, "y": 1, "actions": ["k", "shift+8", "up"], "cap": [-0.014, 0.032, 0.031, 0.032]},
+    {"id": "R31", "group": "right", "x": 8.8, "y": 1, "actions": ["l", "shift+9", "right"], "cap": [-0.025, 0.035, 0.036, 0.035]},
+    {"id": "R41", "group": "right", "x": 9.8, "y": 1, "actions": [";", "shift+0", "'"], "cap": [-0.036, 0.037, 0.041, 0.038]},
+    {"id": "R02", "group": "right", "x": 5.8, "y": 2, "actions": ["n", "-", "home"], "cap": [0.013, 0.01, 0.02, 0.081]},
+    {"id": "R12", "group": "right", "x": 6.8, "y": 2, "actions": ["m", "=", "pgdn"], "cap": [0.002, 0.013, 0.025, 0.084]},
+    {"id": "R22", "group": "right", "x": 7.8, "y": 2, "actions": [",", "[", "pgup"], "cap": [-0.009, 0.015, 0.03, 0.087]},
+    {"id": "R32", "group": "right", "x": 8.8, "y": 2, "actions": [".", "]", "end"], "cap": [-0.02, 0.018, 0.035, 0.09]},
+    {"id": "R42", "group": "right", "x": 9.8, "y": 2, "actions": ["/", "\\", "del"], "cap": [-0.031, 0.02, 0.04, 0.093]},
+    {"id": "RT0", "group": "right", "x": 5.8, "y": 3, "actions": ["enter"], "remap": true, "color": "#1f4f7a", "legend": "#ffffff", "labels": ["↩"], "cap": [0.017, -0.007, 0.02, 0.136]},
+    {"id": "RT1", "group": "right", "x": 6.8, "y": 3, "actions": ["mo(2)"], "remap": true, "cap": [0.006, -0.004, 0.025, 0.139]},
+    {"id": "RT2", "group": "right", "x": 7.8, "y": 3, "actions": ["bspc"], "remap": true, "labels": ["⌫"], "cap": [-0.005, -0.002, 0.03, 0.142]}
+  ],
+  "skins": [
+    {"group": "left", "image": "28-split36-skin/left.png", "x": -0.25, "y": -0.25, "w": 5.5, "h": 4.5},
+    {"group": "right", "image": "28-split36-skin/right.png", "x": 5.55, "y": -0.25, "w": 5.5, "h": 4.5}
+  ],
+  "skinLegends": true,
+  "remapCleaned": true,
+  "cap": {"inset": [0.04, 0.04, 0.04, 0.06], "radius": 0.1}
+}
