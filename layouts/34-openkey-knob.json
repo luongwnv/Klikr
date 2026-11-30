@@ -1,0 +1,71 @@
+{
+  "name": "Openkey 40% Knob White",
+  "spacing": {"x": 19.05, "y": 19.05},
+  "layers": [
+    {"name": "Base", "short": "abc"},
+    {"name": "Number", "short": "123"},
+    {"name": "Nav", "short": "nav"}
+  ],
+  "groups": {
+    "board": {"key": "#e6e5df", "keyTop": "#f1f0eb", "legend": "#2b2b2b", "case": "#ebeae6", "plate": "#6f6e69"}
+  },
+  "keys": [
+    {"id": "r0k0", "x": 0.0, "y": 0, "actions": ["esc", "`", "`"], "group": "board", "cap": [-0.005, -0.006, 0.028, -0.024]},
+    {"id": "r0k1", "x": 1.0, "y": 0, "actions": ["q", "1", "f1"], "group": "board", "cap": [-0.009, -0.006, 0.028, -0.024]},
+    {"id": "r0k2", "x": 2.0, "y": 0, "actions": ["w", "2", "f2"], "group": "board", "cap": [-0.012, -0.006, 0.028, -0.024]},
+    {"id": "r0k3", "x": 3.0, "y": 0, "actions": ["e", "3", "f3"], "group": "board", "cap": [-0.016, -0.006, 0.028, -0.023]},
+    {"id": "r0k4", "x": 4.0, "y": 0, "actions": ["r", "4", "f4"], "group": "board", "cap": [-0.02, -0.006, 0.028, -0.023]},
+    {"id": "r0k5", "x": 5.0, "y": 0, "actions": ["t", "5", "f5"], "group": "board", "cap": [-0.023, -0.006, 0.028, -0.023]},
+    {"id": "r0k6", "x": 6.0, "y": 0, "actions": ["y", "6", "f6"], "group": "board", "cap": [-0.027, -0.006, 0.028, -0.023]},
+    {"id": "r0k7", "x": 7.0, "y": 0, "actions": ["u", "7", "f7"], "group": "board", "cap": [-0.031, -0.006, 0.028, -0.023]},
+    {"id": "r0k8", "x": 8.0, "y": 0, "actions": ["i", "8", "f8"], "group": "board", "cap": [-0.034, -0.006, 0.027, -0.023]},
+    {"id": "r0k9", "x": 9.0, "y": 0, "actions": ["o", "9", "f9"], "group": "board", "cap": [-0.038, -0.006, 0.027, -0.023]},
+    {"id": "r0k10", "x": 10.0, "y": 0, "actions": ["p", "0", "f10"], "group": "board", "cap": [-0.042, -0.006, 0.027, -0.023]},
+    {"id": "r0k11", "x": 11.0, "y": 0, "actions": ["bspc", "del", "del"], "group": "board", "cap": [-0.045, -0.006, 0.027, -0.023]},
+    {"id": "r1k12", "x": 0.0, "y": 1, "w": 1.25, "actions": ["tab", null, "capslock"], "remap": true, "group": "board", "cap": [-0.001, 0.006, 0.03, -0.024]},
+    {"id": "r1k13", "x": 1.25, "y": 1, "actions": ["a", "shift+1", "f11"], "group": "board", "cap": [-0.005, 0.006, 0.03, -0.024]},
+    {"id": "r1k14", "x": 2.25, "y": 1, "actions": ["s", "shift+2", "f12"], "group": "board", "cap": [-0.009, 0.006, 0.029, -0.024]},
+    {"id": "r1k15", "x": 3.25, "y": 1, "actions": ["d", "shift+3", "vol-"], "group": "board", "cap": [-0.013, 0.006, 0.029, -0.023]},
+    {"id": "r1k16", "x": 4.25, "y": 1, "actions": ["f", "shift+4", "vol+"], "homing": true, "group": "board", "cap": [-0.016, 0.006, 0.029, -0.023]},
+    {"id": "r1k17", "x": 5.25, "y": 1, "actions": ["g", "shift+5", "mute"], "group": "board", "cap": [-0.02, 0.006, 0.029, -0.023]},
+    {"id": "r1k18", "x": 6.25, "y": 1, "actions": ["h", "shift+6", "left"], "group": "board", "cap": [-0.024, 0.006, 0.029, -0.023]},
+    {"id": "r1k19", "x": 7.25, "y": 1, "actions": ["j", "shift+7", "down"], "homing": true, "group": "board", "cap": [-0.027, 0.006, 0.029, -0.023]},
+    {"id": "r1k20", "x": 8.25, "y": 1, "actions": ["k", "shift+8", "up"], "group": "board", "cap": [-0.031, 0.006, 0.029, -0.023]},
+    {"id": "r1k21", "x": 9.25, "y": 1, "actions": ["l", "shift+9", "right"], "group": "board", "cap": [-0.035, 0.006, 0.029, -0.023]},
+    {"id": "r1k22", "x": 10.25, "y": 1, "w": 1.75, "actions": ["enter"], "group": "board", "cap": [-0.04, 0.006, 0.028, -0.023]},
+    {"id": "r2k23", "x": 0.0, "y": 2, "w": 1.75, "actions": ["lshift"], "group": "board", "cap": [0.002, 0.017, 0.031, -0.024]},
+    {"id": "r2k24", "x": 1.75, "y": 2, "actions": ["z", "shift+0", "lcmd+z"], "group": "board", "cap": [-0.003, 0.017, 0.031, -0.024]},
+    {"id": "r2k25", "x": 2.75, "y": 2, "actions": ["x", "-", "lcmd+x"], "group": "board", "cap": [-0.007, 0.017, 0.031, -0.024]},
+    {"id": "r2k26", "x": 3.75, "y": 2, "actions": ["c", "=", "lcmd+c"], "group": "board", "cap": [-0.01, 0.017, 0.031, -0.023]},
+    {"id": "r2k27", "x": 4.75, "y": 2, "actions": ["v", "[", "lcmd+v"], "group": "board", "cap": [-0.014, 0.017, 0.03, -0.023]},
+    {"id": "r2k28", "x": 5.75, "y": 2, "actions": ["b", "]", "lcmd+lshift+z"], "group": "board", "cap": [-0.018, 0.017, 0.03, -0.023]},
+    {"id": "r2k29", "x": 6.75, "y": 2, "actions": ["n", "\\", "home"], "group": "board", "cap": [-0.021, 0.017, 0.03, -0.023]},
+    {"id": "r2k30", "x": 7.75, "y": 2, "actions": ["m", ";", "pgdn"], "group": "board", "cap": [-0.025, 0.017, 0.03, -0.023]},
+    {"id": "r2k31", "x": 8.75, "y": 2, "actions": [",", "'", "pgup"], "group": "board", "cap": [-0.028, 0.017, 0.03, -0.023]},
+    {"id": "r2k32", "x": 9.75, "y": 2, "actions": [".", "/", "end"], "group": "board", "cap": [-0.032, 0.017, 0.03, -0.023]},
+    {"id": "r2k33", "x": 10.75, "y": 2, "w": 1.25, "actions": ["rshift"], "remap": true, "group": "board", "cap": [-0.036, 0.017, 0.03, -0.023]},
+    {"id": "r3k34", "x": 0.0, "y": 3, "w": 1.25, "actions": ["lctrl"], "group": "board", "cap": [0.007, 0.029, 0.032, -0.024]},
+    {"id": "r3k35", "x": 1.25, "y": 3, "actions": ["mo(1)"], "remap": true, "labels": ["123"], "group": "board", "cap": [0.003, 0.029, 0.032, -0.024]},
+    {"id": "r3k36", "x": 2.25, "y": 3, "w": 1.25, "actions": ["lcmd"], "group": "board", "cap": [-0.001, 0.029, 0.032, -0.024]},
+    {"id": "r3k37", "x": 3.5, "y": 3, "w": 2.25, "actions": ["space"], "group": "board", "cap": [-0.007, 0.029, 0.032, -0.023]},
+    {"id": "r3k38", "x": 5.75, "y": 3, "w": 2.75, "actions": ["space"], "group": "board", "cap": [-0.016, 0.029, 0.032, -0.023]},
+    {"id": "r3k39", "x": 8.5, "y": 3, "w": 1.25, "actions": ["ropt"], "group": "board", "cap": [-0.024, 0.029, 0.031, -0.023]},
+    {"id": "r3k40", "x": 9.75, "y": 3, "actions": ["mo(2)"], "remap": true, "labels": ["nav"], "group": "board", "cap": [-0.028, 0.029, 0.031, -0.023]},
+    {"id": "r3k41", "x": 10.75, "y": 3, "w": 1.25, "actions": ["rcmd"], "group": "board", "cap": [-0.032, 0.029, 0.031, -0.023]}
+  ],
+  "cases": [
+    {"x": -0.21, "y": -1.05, "w": 13.12, "h": 5.29, "r": 0.06}
+  ],
+  "encoders": [
+    {"id": "K1", "group": "board", "x": 0.279, "y": -0.541, "d": 0.82, "style": "silver", "ccw": "vol-", "cw": "vol+", "press": "mute"}
+  ],
+  "leds": [
+    {"group": "board", "kind": "caps", "x": 12.4386, "y": 0.5121, "w": 0.075, "h": 0.075, "color": "#ff8a1c"}
+  ],
+  "skins": [
+    {"group": "board", "image": "34-openkey-knob-skin/board.png", "x": -0.3, "y": -1.13, "w": 13.3, "h": 5.46}
+  ],
+  "skinLegends": true,
+  "remapCleaned": true,
+  "cap": {"inset": [0.015, 0.012, 0.015, 0.02], "radius": 0.06}
+}

@@ -57,15 +57,16 @@ An on-screen keyboard for macOS that looks exactly like a real keyboard. Klikr s
 | `nut65` | Weikav Nut65 |
 | `rainy75` | Wobkey Rainy 75 (Lavender, Lavender RGB, Silver) |
 | `15-teal60` | 60% ISO, teal and grey |
-| `19-packard-bell` | Packard Bell 101, retro full-size |
 | `20-hhkb-cream` | 60% HHKB with cream kana keycaps |
-| `21-zhuyin` | 60% with Zhuyin keycaps |
 | `23-iso75-red` | 75% ISO German, red and white, with a knob |
-| `24-hiragana` | 60% with red hiragana legends |
 | `25-cherry60` | Cherry 60% HHKB, grey |
 | `27-split65-blue` | 65% split, grey and blue, with a knob |
 | `28-split36` | 36-key split |
 | `29-split-frost` | Split in a white frosted case, with two knobs |
+| `31-clear-orange` | Compact board in a clear acrylic case, black and orange round keycaps |
+| `32-openkey75` | Openkey 75%, white |
+| `33-openkey40` | Openkey 40% ortholinear in a frosted case |
+| `34-openkey-knob` | Openkey 40%, white, with a knob |
 
 ## Settings
 

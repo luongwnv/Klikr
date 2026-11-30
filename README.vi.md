@@ -60,15 +60,16 @@ Bàn phím ảo cho macOS, trông y hệt bàn phím thật. Klikr hiển thị 
 | `nut65` | Weikav Nut65 |
 | `rainy75` | Wobkey Rainy 75 (Lavender, Lavender RGB, Silver) |
 | `15-teal60` | 60% ISO, xanh mòng két và xám |
-| `19-packard-bell` | Packard Bell 101, full-size cổ điển |
 | `20-hhkb-cream` | 60% HHKB keycap kana màu kem |
-| `21-zhuyin` | 60% keycap chú âm (Zhuyin) |
 | `23-iso75-red` | 75% ISO tiếng Đức, đỏ trắng, có núm xoay |
-| `24-hiragana` | 60% chữ hiragana đỏ |
 | `25-cherry60` | Cherry 60% HHKB màu xám |
 | `27-split65-blue` | 65% tách đôi, xám xanh, có núm xoay |
 | `28-split36` | Split 36 phím |
 | `29-split-frost` | Split vỏ nhựa trắng mờ, 2 núm xoay |
+| `31-clear-orange` | Bàn nhỏ vỏ acrylic trong, keycap tròn đen chữ cam |
+| `32-openkey75` | Openkey 75% màu trắng |
+| `33-openkey40` | Openkey 40% ortho, vỏ nhựa mờ |
+| `34-openkey-knob` | Openkey 40% màu trắng, có núm xoay |
 
 ## Cài đặt
 
